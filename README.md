@@ -28,7 +28,7 @@ Ho Chi Minh City, Viet Nam · Open to full-time Full-Stack roles (on-site, hybri
 | Languages | TypeScript, JavaScript |
 | Frontend | React, Next.js (App Router), Vue.js, Redux Toolkit / RTK Query, TanStack Query, Zustand, React Hook Form, Tailwind CSS, shadcn/ui, Material-UI, Ant Design, Framer Motion |
 | Backend | Node.js, Express, REST APIs, MongoDB, PostgreSQL + Prisma, JWT & wallet-signature auth, Socket.io |
-| AI | OpenAI & Gemini APIs, Vercel AI SDK, streaming LLM UIs (SSE), prompt engineering |
+| AI | OpenAI & Gemini APIs, Vercel AI SDK, streaming LLM UIs (SSE), Claude Code / OpenAI Codex |
 | DevOps & Cloud | Git, Docker, GitHub Actions (CI/CD), AWS (EC2, S3), Vercel, Firebase |
 | Testing | Jest, Vitest |
 
