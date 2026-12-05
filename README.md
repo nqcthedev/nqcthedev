@@ -3,7 +3,7 @@
 # Nguyen Quoc Cuong
 
 <a href="https://portfolio-pearl-theta-le5y3r1pbf.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js;Shipping+AI+features+to+production" alt="Full-Stack Developer — React · Next.js · TypeScript · Node.js" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Building+web+products+end+to+end;Shipping+AI+features+to+production;Open+to+full-time+Full-Stack+roles" alt="Building web products end to end · Shipping AI features to production" />
 </a>
 
 **Full-Stack Developer · React / Next.js / TypeScript / Node.js · AI integration**<br/>
